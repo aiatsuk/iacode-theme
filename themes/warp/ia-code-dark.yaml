@@ -7,12 +7,12 @@ details: "darker"
 terminal_colors:
   bright:
     black: "#525252"
-    red: "#f2777a"
-    green: "#b1be5a"
-    yellow: "#f2b160"
-    blue: "#7aa4c2"
-    magenta: "#b893be"
-    cyan: "#15bdec"
+    red: "#ff8a8d"
+    green: "#c5d46a"
+    yellow: "#ffc06a"
+    blue: "#8cb8d8"
+    magenta: "#caa5d0"
+    cyan: "#35d0ff"
     white: "#ffffff"
   normal:
     black: "#181818"

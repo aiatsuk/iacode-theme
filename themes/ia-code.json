@@ -91,12 +91,12 @@
         "terminal.ansi.cyan": "#15bdec",
         "terminal.ansi.white": "#c5c9c6",
         "terminal.ansi.bright_black": "#525252",
-        "terminal.ansi.bright_red": "#f2777a",
-        "terminal.ansi.bright_green": "#b1be5a",
-        "terminal.ansi.bright_yellow": "#f2b160",
-        "terminal.ansi.bright_blue": "#7aa4c2",
-        "terminal.ansi.bright_magenta": "#b893be",
-        "terminal.ansi.bright_cyan": "#15bdec",
+        "terminal.ansi.bright_red": "#ff8a8d",
+        "terminal.ansi.bright_green": "#c5d46a",
+        "terminal.ansi.bright_yellow": "#ffc06a",
+        "terminal.ansi.bright_blue": "#8cb8d8",
+        "terminal.ansi.bright_magenta": "#caa5d0",
+        "terminal.ansi.bright_cyan": "#35d0ff",
         "terminal.ansi.bright_white": "#ffffff",
 
         "link_text.hover": "#f2b160",
@@ -125,9 +125,9 @@
         "hint.background": "#7aa4c220",
         "hint.border": "#7aa4c260",
 
-        "ignored": "#525252",
-        "ignored.background": "#52525220",
-        "ignored.border": "#52525260",
+        "ignored": "#5a5a5a",
+        "ignored.background": "#5a5a5a20",
+        "ignored.border": "#5a5a5a60",
 
         "info": "#15bdec",
         "info.background": "#15bdec20",
@@ -137,9 +137,9 @@
         "modified.background": "#f2b16020",
         "modified.border": "#f2b16060",
 
-        "predictive": "#525252",
-        "predictive.background": "#52525220",
-        "predictive.border": "#52525260",
+        "predictive": "#606060",
+        "predictive.background": "#60606020",
+        "predictive.border": "#60606060",
 
         "renamed": "#7aa4c2",
         "renamed.background": "#7aa4c220",
@@ -149,9 +149,9 @@
         "success.background": "#b1be5a20",
         "success.border": "#b1be5a60",
 
-        "unreachable": "#525252",
-        "unreachable.background": "#52525220",
-        "unreachable.border": "#52525260",
+        "unreachable": "#4a4a4a",
+        "unreachable.background": "#4a4a4a20",
+        "unreachable.border": "#4a4a4a60",
 
         "warning": "#f2b160",
         "warning.background": "#f2b16020",
@@ -276,12 +276,6 @@
             "color": "#f2b160"
           },
           "punctuation": {
-            "color": "#afb1af"
-          },
-          "punctuation.bracket": {
-            "color": "#afb1af"
-          },
-          "punctuation.delimiter": {
             "color": "#afb1af"
           },
           "punctuation.list_marker": {
@@ -418,12 +412,12 @@
         "terminal.ansi.cyan": "#0184bc",
         "terminal.ansi.white": "#f5f6f6",
         "terminal.ansi.bright_black": "#888888",
-        "terminal.ansi.bright_red": "#e45649",
-        "terminal.ansi.bright_green": "#3d8b40",
+        "terminal.ansi.bright_red": "#ff4d3d",
+        "terminal.ansi.bright_green": "#4aa84e",
         "terminal.ansi.bright_yellow": "#c18401",
-        "terminal.ansi.bright_blue": "#4078f2",
-        "terminal.ansi.bright_magenta": "#a626a4",
-        "terminal.ansi.bright_cyan": "#0184bc",
+        "terminal.ansi.bright_blue": "#5089ff",
+        "terminal.ansi.bright_magenta": "#c030bd",
+        "terminal.ansi.bright_cyan": "#00a3e0",
         "terminal.ansi.bright_white": "#ffffff",
 
         "link_text.hover": "#2196f3",
@@ -452,9 +446,9 @@
         "hint.background": "#4078f220",
         "hint.border": "#4078f260",
 
-        "ignored": "#aaaaaa",
-        "ignored.background": "#aaaaaa20",
-        "ignored.border": "#aaaaaa60",
+        "ignored": "#a0a0a0",
+        "ignored.background": "#a0a0a020",
+        "ignored.border": "#a0a0a060",
 
         "info": "#2196f3",
         "info.background": "#2196f320",
@@ -464,9 +458,9 @@
         "modified.background": "#98680120",
         "modified.border": "#98680160",
 
-        "predictive": "#aaaaaa",
-        "predictive.background": "#aaaaaa20",
-        "predictive.border": "#aaaaaa60",
+        "predictive": "#b5b5b5",
+        "predictive.background": "#b5b5b520",
+        "predictive.border": "#b5b5b560",
 
         "renamed": "#4078f2",
         "renamed.background": "#4078f220",
@@ -476,9 +470,9 @@
         "success.background": "#3d8b4020",
         "success.border": "#3d8b4060",
 
-        "unreachable": "#aaaaaa",
-        "unreachable.background": "#aaaaaa20",
-        "unreachable.border": "#aaaaaa60",
+        "unreachable": "#9a9a9a",
+        "unreachable.background": "#9a9a9a20",
+        "unreachable.border": "#9a9a9a60",
 
         "warning": "#986801",
         "warning.background": "#98680120",
@@ -603,12 +597,6 @@
             "color": "#805700"
           },
           "punctuation": {
-            "color": "#666666"
-          },
-          "punctuation.bracket": {
-            "color": "#666666"
-          },
-          "punctuation.delimiter": {
             "color": "#666666"
           },
           "punctuation.list_marker": {

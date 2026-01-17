@@ -7,12 +7,12 @@ details: "lighter"
 terminal_colors:
   bright:
     black: "#888888"
-    red: "#e45649"
-    green: "#3d8b40"
+    red: "#ff4d3d"
+    green: "#4aa84e"
     yellow: "#c18401"
-    blue: "#4078f2"
-    magenta: "#a626a4"
-    cyan: "#0184bc"
+    blue: "#5089ff"
+    magenta: "#c030bd"
+    cyan: "#00a3e0"
     white: "#ffffff"
   normal:
     black: "#424242"
