@@ -1,0 +1,1 @@
+codex-theme-v1:{"codeThemeId":"linear","theme":{"accent":"#06c1ff","contrast":60,"fonts":{"code":"Geist Mono Nerd Font","ui":"Geist"},"ink":"#cccccc","opaqueWindows":true,"semanticColors":{"diffAdded":"#89a474","diffRemoved":"#cf7f7d","skill":"#b48fb0"},"surface":"#1a1a1a"},"variant":"dark"}

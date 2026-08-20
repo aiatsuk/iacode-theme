@@ -1,7 +1,7 @@
 id = "iacode-theme"
 name = "IA Code Theme"
 description = "Features both dark and light variants with carefully selected colors for distraction-free coding."
-version = "0.1.0"
+version = "0.3.0"
 authors = ["Andrei Iatsuk"]
 license = "MIT"
 repository = "https://github.com/aiatsuk/iacode-theme"

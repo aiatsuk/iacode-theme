@@ -1,0 +1,45 @@
+{
+  "name": "ia-code-theme",
+  "displayName": "IA Code Theme",
+  "description": "Distraction-free dark and light themes for Zed, VS Code, Cursor, Warp, Ghostty, and Codex Desktop.",
+  "version": "0.3.0",
+  "publisher": "aiatsuk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiatsuk/iacode-theme.git"
+  },
+  "homepage": "https://github.com/aiatsuk/iacode-theme#readme",
+  "bugs": {
+    "url": "https://github.com/aiatsuk/iacode-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "zed",
+    "vscode",
+    "cursor",
+    "warp",
+    "ghostty"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "IA Code Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vscode/ia-code-dark-color-theme.json"
+      },
+      {
+        "label": "IA Code Light",
+        "uiTheme": "vs",
+        "path": "./themes/vscode/ia-code-light-color-theme.json"
+      }
+    ]
+  }
+}

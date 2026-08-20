@@ -1,0 +1,13 @@
+.gitignore
+.DS_Store
+**/.DS_Store
+*.vsix
+extension.toml
+preview.html
+meetings/**
+palette/**
+scripts/**
+themes/ia-code.json
+themes/warp/**
+themes/codex-desktop/**
+themes/ghostty/**

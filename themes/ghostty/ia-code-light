@@ -1,0 +1,23 @@
+# Generated from palette/ia-code.json — run: python3 scripts/build.py
+palette = 0=#424242
+palette = 1=#bb4a47
+palette = 2=#5b7844
+palette = 3=#8f6831
+palette = 4=#4f70a1
+palette = 5=#945c90
+palette = 6=#00779f
+palette = 7=#f5f6f6
+palette = 8=#888888
+palette = 9=#c9514e
+palette = 10=#648947
+palette = 11=#a6742e
+palette = 12=#5179b3
+palette = 13=#a4619f
+palette = 14=#0086b3
+palette = 15=#ffffff
+background = #f5f6f6
+foreground = #424242
+cursor-color = #00779f
+cursor-text = #ffffff
+selection-background = #c7dee6
+selection-foreground = #424242
